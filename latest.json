@@ -1,7 +1,8 @@
 {
   "version": "3.2.0",
   "pluginVersion": "3.2.0",
-  "releasedAt": "2026-12-25T09:34:00.731Z",
+  "standaloneVersion": "4.3.8",
+  "releasedAt": "2026-12-25T17:31:14.444Z",
   "forceUpdate": false,
   "licenseServer": "https://dsh.gz009.com",
   "pricing": {
@@ -20,8 +21,13 @@
     "fileName": "ai-staff-studio-dsh-3.2.0-upgrade.tgz",
     "size": 29037697,
     "sha256": "024c841ab97c7bf73a054de9737de70b0f562d2512542a71bacb973d151bebe5",
-    "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-upgrade.tgz",
+    "url": "https://gitee.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-upgrade.tgz",
     "mirrors": [
+      {
+        "source": "gitee",
+        "label": "Gitee 国内高速源",
+        "url": "https://gitee.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-upgrade.tgz"
+      },
       {
         "source": "github",
         "label": "GitHub 全球源",
@@ -40,8 +46,13 @@
       "fileName": "ai-staff-studio-dsh-3.2.0-install.tgz",
       "size": 29038443,
       "sha256": "17edd561dfc44c86ed8ca9116db2e730f75e23b69b029295d24b2339069224d6",
-      "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-install.tgz",
+      "url": "https://gitee.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-install.tgz",
       "mirrors": [
+        {
+          "source": "gitee",
+          "label": "Gitee 国内高速源",
+          "url": "https://gitee.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-install.tgz"
+        },
         {
           "source": "github",
           "label": "GitHub 全球源",
@@ -53,6 +64,39 @@
           "url": "https://dsh.gz009.com/releases/ai-staff-studio-dsh-3.2.0-install.tgz"
         }
       ]
+    },
+    "win_x64_standalone_lite": {
+      "label": "Pi 底座独立版轻量引导包 v3.1.0-Lite（25.4 MB · 装后可在线升至最新完整版）",
+      "version": "3.1.0-lite",
+      "fileName": "AI-Staff-Studio-v3.1.0-Lite-win-x64.zip",
+      "size": 26608201,
+      "sha256": "abf84dd4b17edf5ab3ebb3ebadc9bbe18f87eaf28d00210933c4e266f8e0a21b",
+      "url": "https://gitee.com/lesumhui/ai-staff-studio-releases/releases/download/v4.3.8-standalone/AI-Staff-Studio-v3.1.0-Lite-win-x64.zip",
+      "mirrors": [
+        {
+          "source": "gitee",
+          "label": "Gitee 国内高速源",
+          "url": "https://gitee.com/lesumhui/ai-staff-studio-releases/releases/download/v4.3.8-standalone/AI-Staff-Studio-v3.1.0-Lite-win-x64.zip"
+        },
+        {
+          "source": "github",
+          "label": "GitHub 全球源",
+          "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v4.3.8-standalone/AI-Staff-Studio-v3.1.0-Lite-win-x64.zip"
+        },
+        {
+          "source": "dsh.gz009.com",
+          "label": "官方源（dsh.gz009.com）",
+          "url": "https://dsh.gz009.com/releases/AI-Staff-Studio-v3.1.0-Lite-win-x64.zip"
+        }
+      ]
+    },
+    "win_x64_v438_standalone": {
+      "label": "Pi 底座独立完整便携版 v4.3.8（891.6 MB · 含本地 1B 底座与 ego 浏览器）",
+      "version": "4.3.8",
+      "fileName": "AI-Staff-Studio-v4.3.8-Electron-win-x64.zip",
+      "size": 934920502,
+      "sha256": "cbfb35cc06a9189db1c27718b7cd641e1e7672762b33b3fd513984504d0fd99d",
+      "url": "https://dsh.gz009.com/releases/AI-Staff-Studio-v4.3.8-Electron-win-x64.zip"
     }
   }
 }
