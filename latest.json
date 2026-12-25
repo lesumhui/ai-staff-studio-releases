@@ -1,0 +1,58 @@
+{
+  "version": "3.2.0",
+  "pluginVersion": "3.2.0",
+  "releasedAt": "2026-12-25T08:13:21.120Z",
+  "forceUpdate": false,
+  "licenseServer": "https://dsh.gz009.com",
+  "pricing": {
+    "license": "¥99 / 年（原价 ¥299 / 年）",
+    "api": "¥99 / 月（包，原价 ¥199 / 月）",
+    "contact": "13434766665"
+  },
+  "changelog": [
+    "商业使用授权调整为 ¥99 / 年，与 API 接入服务（¥99 / 月包）独立计费",
+    "DSH 底层模型提供商自动同步覆盖，工作台设置一键直通 DSH 全会话",
+    "飞书 WebSocket 长连接双向同步 + 桌面端会话同步 + 总助手实时执行状态提示",
+    "外部 CLI 员工自动使用各自原生模型与登录态，WorkBuddy / CodeBuddy 调用全面修复",
+    "商业保护版单文件编译打包，支持 Gitee / GitHub / dsh.gz009.com 三源自动更新"
+  ],
+  "patch": {
+    "fileName": "dsh-media-desk-3.2.0-commercial-upgrade.tgz",
+    "size": 29037672,
+    "sha256": "0057fbb73fe04c7bafb2a0339d4de1747d572a9ba24be6fcb7acedc2bf7a1acc",
+    "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/dsh-media-desk-3.2.0-commercial-upgrade.tgz",
+    "mirrors": [
+      {
+        "source": "github",
+        "label": "GitHub 全球源",
+        "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/dsh-media-desk-3.2.0-commercial-upgrade.tgz"
+      },
+      {
+        "source": "dsh.gz009.com",
+        "label": "官方源（dsh.gz009.com）",
+        "url": "https://dsh.gz009.com/releases/dsh-media-desk-3.2.0-commercial-upgrade.tgz"
+      }
+    ]
+  },
+  "full": {
+    "dsh_plugin_commercial": {
+      "label": "DSH 商业授权插件包 v3.2.0",
+      "fileName": "dsh-media-desk-3.2.0-commercial-install.tgz",
+      "size": 29047569,
+      "sha256": "4a34ed83d722063d79b8cb9b8a0bcbb4be812f684def130427978c6418d365dc",
+      "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/dsh-media-desk-3.2.0-commercial-install.tgz",
+      "mirrors": [
+        {
+          "source": "github",
+          "label": "GitHub 全球源",
+          "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/dsh-media-desk-3.2.0-commercial-install.tgz"
+        },
+        {
+          "source": "dsh.gz009.com",
+          "label": "官方源（dsh.gz009.com）",
+          "url": "https://dsh.gz009.com/releases/dsh-media-desk-3.2.0-commercial-install.tgz"
+        }
+      ]
+    }
+  }
+}
