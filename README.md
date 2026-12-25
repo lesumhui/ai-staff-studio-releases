@@ -1,143 +1,139 @@
-# AI 员工 STUDIO · 全能自媒体与私域 AI 员工工作台（商业授权发行库）
-
-[![Version DSH](https://img.shields.io/badge/DSH%20Plugin-v3.2.0-2563eb.svg)](https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v3.2.0)
-[![Version Pi](https://img.shields.io/badge/Pi%20Standalone-v4.3.8-16a34a.svg)](https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v4.3.8-standalone)
-[![Commercial License](https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E6%8E%88%E6%9D%83-%C2%A599%2F%E5%B9%B4-ea580c.svg)](#-价格透明使用授权与-api-接入彻底分开)
-[![Free Trial](https://img.shields.io/badge/%E6%96%B0%E7%94%A8%E6%88%B7%E4%BD%93%E9%AA%8C-24h%E5%85%A8%E5%8A%9F%E8%83%BD%E5%85%8D%E8%B4%B9-7c3aed.svg)](https://opc.gz009.com)
-[![Gitee Mirror](https://img.shields.io/badge/Gitee-%E5%9B%BD%E5%86%85%E9%AB%98%E9%80%9F%E9%95%9C%E5%83%8F-c71d23.svg)](https://gitee.com/lesumhui/ai-staff-studio-releases)
-[![Open-Source Extensions](https://img.shields.io/badge/AGPL--3.0-%E5%BC%80%E6%BA%90%E6%89%A9%E5%B1%95%E6%A8%A1%E6%9D%BF%E5%BA%93-0f766e.svg)](https://github.com/lesumhui/ai-staff-studio)
-
-> **别再把 AI 当成只能一问一答的聊天框了。**  
-> **AI 员工 STUDIO** 是一套真正跑在你自己电脑上的 **「全自动 AI 员工团队工作台」**——从 **17 平台找爆款、网页一键转 RSS、风格复刻一键成图文/分镜、多平台排期分发、视频自动剪辑，到多 AI 员工开会协作、16+ 外部 CLI 调度、飞书手机端随时派活、AI 客服与私域获客**，全流程闭环跑通。
->
-> - **只要 ¥99 / 年**（原价 ¥299/年，**折合每天 2 毛 7**）即可解锁全功能软件使用 + 一年持续更新；
-> - **零门槛先验货**：下载安装后用邮箱注册即送 **24 小时全功能免费体验**，满意再激活！
-> - **不绑架 API**：自带任意 OpenAI 兼容 Key 即可使用，也可按需单独购买平台 **¥99 / 月包**（含 MiniMax H3 视频与全套文本/生图模型）。
+<div align="center">
+  <h1>AI 员工 STUDIO</h1>
+  <h2>双底座全能自媒体与私域 AI 员工工作台（商业授权发行库）</h2>
+  双底座同构 · 16大工作台 · 16+外部CLI原生调度 · 飞书双向同步 · 本地隐私优先 · 开箱即用
+  <br /><br />
+  <a href="https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v3.2.0"><img src="https://img.shields.io/badge/DSH%20%E6%8F%92%E4%BB%B6%E7%89%88-v3.2.0-2563eb.svg" alt="DSH v3.2.0" /></a>
+  <a href="https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v4.3.8-standalone"><img src="https://img.shields.io/badge/Pi%20%E7%8B%AC%E7%AB%8B%E7%89%88-v4.3.8-16a34a.svg" alt="Pi v4.3.8" /></a>
+  <a href="#-免费体验与授权方案"><img src="https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E6%8E%88%E6%9D%83-%C2%A599%2F%E5%B9%B4-ea580c.svg" alt="¥99/年" /></a>
+  <a href="https://opc.gz009.com"><img src="https://img.shields.io/badge/%E6%96%B0%E7%94%A8%E6%88%B7%E6%B3%A8%E5%86%8C-24h%E5%85%8D%E8%B4%B9%E4%BD%93%E9%AA%8C-7c3aed.svg" alt="24h体验" /></a>
+  <a href="https://gitee.com/lesumhui/ai-staff-studio-releases"><img src="https://img.shields.io/badge/Gitee-%E5%9B%BD%E5%86%85%E9%AB%98%E9%80%9F%E9%95%9C%E5%83%8F-c71d23.svg" alt="Gitee" /></a>
+  <a href="https://github.com/lesumhui/ai-staff-studio"><img src="https://img.shields.io/badge/AGPL--3.0-%E5%BC%80%E6%BA%90%E6%89%A9%E5%B1%95%E6%A8%A1%E6%9D%BF%E5%BA%93-0f766e.svg" alt="Open Source" /></a>
+</div>
 
 ---
 
-## 一、两套底层系统，一套数据与授权（按需任选，同机共存）
+- 🤝 **多 AI 员工真并发 & 协作会议房间**（支持私聊、群聊、`@某员工` / `@所有人` / `@管理员` 自动拆任务、并行执行与成果归档）
+- 🚀 **双底座同构自由切换**（DSH 插件版 `ai-staff-studio-dsh v3.2.0` + 免装 DSH 的 Pi 1.10 独立便携版 `v4.3.8`，同机共存互不冲突）
+- 🤖 **16+ 外部 CLI 智能体原生接入**（Claude Code / OpenCode / Codex / Gemini CLI / WorkBuddy·CodeBuddy / Antigravity / Hermes 等，坚持使用各 CLI 自身原生模型与登录态）
+- 💬 **飞书 WebSocket 长连接双向同步**（免公网回调，手机飞书发一句，电脑总助手自动执行并回传结果，桌面端回复同步推送飞书）
+- 🔥 **17 平台爆款雷达 + 任意网页一键转 RSS**（抖音/小红书/B站/公众号/知乎等 17 平台快搜，小红书自动补全 `xsec_token` 防破图，写作风格复刻 + 一键成图文/分镜/自动剪辑）
+- 🧠 **本地知识库自动注入 + 混合双模型省钱**（Markdown 知识库 24h 同篇去重注入 + 长会话静默压缩 + 本地 1B 轻模型跑高频轻任务 0 云端额度）
+- 🐙 **74+ 内置 MCP 工具 & OPC 六大扩展库**（技能 / 插件 / CLI / MCP / 系统插件 / 市场一键扩展，配合 AGPL-3.0 开源扩展模板 3 分钟自建工具）
+- 🔒 **本地优先零明文泄露 & 授权与 API 彻底解耦**（密钥 `0600` 存本机；自带任意 OpenAI 兼容 API Key 照样全功能用，绝不绑架买高价 Token）
 
-很多团队既想用 **DeepSeek Harness (DSH)** 的强大插件生态，又希望有一键双击即用的 **免安装便携桌面版**。所以我们从底层做了 **「双底座同构架构」**——两套系统共享同一套商业授权、同一套 `api.gz009.com` 计费池与同一套工作台能力：
+---
+
+## 底层架构与开发思路
+
+开源扩展模板与协议入门：https://github.com/lesumhui/ai-staff-studio （Gitee 镜像：https://gitee.com/lesumhui/ai-staff-studio ）
 
 ```mermaid
 flowchart TB
-  User["创作者 / 老板（桌面端 + 飞书手机端双向同步）"]
-  User --> DSH["底座一：DSH 插件版 (ai-staff-studio-dsh v3.2.0)<br/>Cordis 双向挂载 · 自动接管 DSH 底层 LLM 提供商"]
-  User --> Pi["底座二：Pi 独立便携版 (AI Staff Studio v4.3.8)<br/>Electron + Pi 1.10 内核 + 本地 1B 引擎 + 内置 ego 浏览器"]
+  User["创作者 / 一人公司（桌面端 + 飞书手机端双向实时同步）"]
+  User --> DSH["底座 1：DSH 插件版 (ai-staff-studio-dsh v3.2.0)<br/>Cordis 双半片单文件编译 · 自动覆盖接管 DSH 底层 LLM 提供商"]
+  User --> Pi["底座 2：Pi 独立便携版 (AI Staff Studio v4.3.8)<br/>Electron + Pi 1.10 并发内核 + 本地 1B 引擎 + 内置 ego 浏览器"]
 
-  DSH --> Core["AI 员工 STUDIO 统一工作台引擎"]
+  DSH --> Core["AI 员工 STUDIO 核心工作台（74+ MCP 工具 · 16 大业务菜单）"]
   Pi --> Core
 
-  Core --> Create["创作中心<br/>灵感库 · 17 平台快搜 · 网页转 RSS · 一键成稿/配图/分镜 · 剪辑成片"]
-  Core --> Team["AI 员工与编排中心<br/>总助手调度 · 多 Agent 会议房间 · 16+ 外部 CLI 原生模型接入 · 74+ MCP 工具"]
-  Core --> Ops["运营与增长中心<br/>自媒体/电商账号托管 · AI 客服 · AI 获客 · 飞书长连接双向同步 · 定时心跳"]
+  Core --> Create["创作中心<br/>灵感库 · 17 平台快搜 · 网页转 RSS · 风格复刻 · 一键成稿/配图/分镜/剪辑"]
+  Core --> Team["AI 员工 & 编排中心<br/>总助手纯调度员 · 多 Agent 会议房间 · 16+ 外部 CLI 原生模型 · 定时心跳"]
+  Core --> Ops["运营 & 增长中心<br/>自媒体/电商账号托管 · AI 客服 · AI 获客 · 飞书长连接双向同步"]
 
-  Core --> Auth["授权中心 dsh.gz009.com<br/>¥99/年一机一码 · 离线容错 · 附带 RSSHub"]
-  Core --> API["模型网关 api.gz009.com 或任意自定义 API<br/>双端共用同一额度 · 绝不重复收费"]
+  Core --> Auth["授权中心 dsh.gz009.com<br/>¥99/年 一机一码 · 离线容错 · 附带 RSSHub"]
+  Core --> API["模型网关 api.gz009.com 或任意自定义 API<br/>DSH 版与 Pi 独立版共用同一额度池合并计费"]
 ```
 
-### 两套版本怎么选？
+### 为什么做这套架构（4 条核心工程原则）
+1. **使用授权与 API 物理分离**：软件授权 **¥99 / 年**（折合每天 2 毛 7），不靠高价转卖 Token 赚钱；你有自己的 DeepSeek / OpenAI / 硅基流动 / 火山方舟 Key 直接填进自定义 API 就能跑全套；想一站式省心，再按需单独选 **¥99 / 月 API 接入包**。
+2. **双底座互补共存**：习惯 DeepSeek Harness 生态的装 **DSH 插件版（27.7 MB）**，插件会自动把你的模型同步覆盖到 DSH 底层提供商；想要双击即用、带内置登录态浏览器和本地 1B 引擎的用 **Pi 独立便携版（v4.3.8）**。
+3. **外部 CLI 绝不阉割**：接入 Claude Code / Codex / OpenCode / WorkBuddy(CodeBuddy) 等外部 CLI 时，不强行用平台模型覆盖，让每家最强原生 CLI 各司其职。
+4. **本地隐私 & 商业保护兼得**：所有灵感、知识库、账号 Cookie、密钥只留本机（权限 `0600`）；商业发行包采用单文件编译压缩保护，保障团队长期稳定更新。
 
-| 对比维度 | **DSH 插件版**（`ai-staff-studio-dsh v3.2.0`） | **Pi 底座独立便携版**（`AI Staff Studio v4.3.8`） |
+---
+
+## 全套菜单与功能清单（3 大板块 · 16 大工作台 + 全局双抽屉）
+
+| 板块 | 菜单 | 核心能帮你干什么 |
 |---|---|---|
-| **适合人群** | 已安装 DeepSeek Harness (DSH) 桌面端、想把整套自媒体/AI 员工能力无缝装进 DSH 的用户 | 不想折腾环境、希望**解压双击即用**、开箱自带内置浏览器与本地 1B 轻模型引擎的用户 |
-| **底层技术栈** | Cordis 插件双半片（单文件编译保护 `dist/host.mjs` + `dist/client.js`），与 DSH 原生会话深度打通 | Electron + Pi 1.10 自研并发内核 + 本地 1B 轻模型底座 + 内置登录态 ego 浏览器 |
-| **特色能力** | 工作台 API 设置自动同步覆盖 DSH 底层模型提供商（告别 `Authentication required`）；全功能零源码泄露 | 多 AI 员工**真并发**（A 员工干活时 B/C 员工照常流式对话）、媒体工作台按账号独立会话、总助手自动帮装外部 CLI |
-| **体积与下载** | **27.7 MB**（GitHub & Gitee 双端高速直下） | **Lite 引导包 25.4 MB**（双端直下） / **v4.3.8 完整便携体 891.6 MB**（官方源高速直下） |
-| **授权与 API 互通** | 与 Pi 独立版完全互通；使用授权 `¥99/年`、API 套餐双端共用同一额度池合并计费 | 与 DSH 版同机共存不冲突，数据与配置完全隔离 |
+| **总控** | **总助手会话** | 全局总调度员：一句话派活给指定 AI 员工、召唤桌面宠物、实时显示多步执行进度、**飞书双向实时同步** |
+| **创作** | **灵感工作台** | 灵感库 + **17 平台爆款快搜**（小红书补 `xsec_token` 防扫码墙）+ **任意网页一键转 RSS** + 风格复刻一键成图文/分镜 |
+| **创作** | **创作工作台** | 多版本 AI 写稿、定向局部改稿、口播脚本/长文体裁切换、封面大字与单图重画 |
+| **创作** | **创作分发** | 按平台自动生成标题/正文/话题发布包，内置浏览器辅助填表发布 + 发布状态台账 |
+| **创作** | **Flow 工作台** | 可视化节点流水线、**短剧 Pro**（分镜 → 关键帧 → 图生视频 → 配音合成）、代码成片、时间线自动剪辑 + 内置 `yt-dlp` |
+| **运营** | **内容工作 / 日常排期** | 灵感 → 大纲 → 草稿 → 待发 → 已发布全周期看板 + 可视化日历排期提醒 |
+| **运营** | **媒体库 / 知识库 / 任务管理** | 生图（商汤 SenseNova / MiniMax H3 Image）与视频（MiniMax H3 / Sora 2 / Grok）自动归档；Markdown 知识库自动注入去重；全局任务追踪 |
+| **系统** | **媒体工作台 / 电商工作台** | 多平台自媒体账号 12h 定时自动采集 + 账号专属 RSS 输出 + 独立员工会话；电商店铺采集 / 对标选品 / 铺货包合规检查 |
+| **系统** | **AI 员工（王牌）** | 三标签（消息 / 会议房间 / 通讯录）：多 Agent 群聊协作、任务板并行执行、**16+ 外部 CLI 一键接入与体检** |
+| **系统** | **AI 客服 / AI 获客** | 识流桌面托管、聊天记录/PDF 自动学话术、主动跟进计划、线索扫描与意向打分 |
+| **系统** | **编排 / 扩展** | 多步自动化工作流 + 定时心跳巡检；对接 **OPC 六大扩展库（`opc.gz009.com`）** + 飞书/企微/钉钉/Telegram 扫码通道 |
+| **全局** | **右侧双抽屉** | **全局多标签侧栏浏览器**（内置浏览 + 网页一键转 RSS）+ **常驻总助手抽屉**（任意页面随时引用改稿） |
 
 ---
 
-## 二、全套菜单与核心功能全景（3 大板块 · 16 大工作台 + 全局双抽屉）
+## 部署资源与环境要求
 
-打开软件，左侧菜单直接按「**总控 → 创作 → 运营 → 系统**」排布，新手 5 分钟就能上手，老手可深度编排：
-
-### 总控入口
-- **总助手会话**：全局纯调度总管——一句话就能把任务派发给指定 AI 员工、拉起多员工协作、召唤桌面宠物，并原生支持 **飞书长连接双向同步**（手机飞书发一句，家里电脑自动干活并把结果发回飞书；桌面端回复也会自动同步回飞书），多步调用时实时展示执行进度。
-
-### 板块一：创作中心（从找选题到成片分发一条龙）
-1. **灵感工作台**：
-   - **灵感库 + 爆款雷达**：覆盖 **抖音 / 小红书 / B站 / 快手 / 知乎 / 公众号 / 今日头条 / 百家号 / 贴吧 / 微博 / 豆瓣 / 掘金 / 搜狐 / 网易 / 新浪 / 百度资讯 / 西瓜视频** 17 大平台快搜（小红书自动补全 `xsec_token`、内置封面代理防破图，不再被扫码墙拦住）；
-   - **任意网页一键转 RSS** + 授权附带 **RSSHub** 自动同步，持续把行业情报喂进灵感库；
-   - **写作风格复刻**：贴几篇你自己的历史爆款，提炼口头禅、断句和论证逻辑，一键生成像你本人写的口播脚本/长文 + 封面大字 + 配图 + 分镜。
-2. **创作工作台**：AI 写稿多版本管理、局部定向改稿（只改指定段落不重写全文）、口播/文章体裁切换、配图单张重画与导出。
-3. **创作分发**：按平台规则自动裁剪标题/正文/话题生成发布包，支持调用内置浏览器自动打开创作页并辅助填表，全流程记录发布台账。
-4. **Flow 工作台**：可视化节点流水线、短剧 Pro（故事设定 → 分镜 → 定妆关键帧 → 图生视频 → 配音合成）、代码成片、时间线自动剪辑渲染（内置 `yt-dlp.exe` 采集与 `ffmpeg` 渲染）。
-
-### 板块二：运营中心（内容资产越用越值钱）
-5. **内容工作**：按灵感 / 大纲 / 草稿 / 待发 / 已发布全生命周期看板管理。
-6. **日常排期**：可视化日历排期，到期提醒与定时推送。
-7. **媒体库**：所有生图（商汤 SenseNova U1.5 / MiniMax H3 Image / Agnes）、视频（MiniMax H3 / Sora 2 / Grok / Agnes）与下载素材自动分类入库、打标签、一键复用。
-8. **知识库**：本地 Markdown 知识库，混合检索自动按需注入总助手与 AI 员工上下文（24 小时同篇去重，零冗余 Token 浪费），支持长会话静默压缩归档。
-9. **任务管理**：全局追踪所有创作、渲染、采集与 Agent 长任务状态，支持随时重试与取消。
-
-### 板块三：系统与增长中心（真正的「一人公司」团队引擎）
-10. **媒体工作台**：管理所有自媒体账号资产，支持每 12 小时自动巡检采集粉丝与作品数据、生成专属 RSS 订阅地址，并为每个账号绑定专属 AI 运营员工。
-11. **电商工作台**：电商店铺资料采集、爆品对标分析、铺货包生成与话术合规体检。
-12. **AI 员工（核心王牌）**：
-    - 三栏聊天式交互：**私聊消息 / 多 Agent 会议房间 / 通讯录（16+ 外部智能体一键接入）**；
-    - 会议房间支持 `@某员工`、`@所有人`、`@管理员` 自动拆任务、并行执行、成果验收与文件产物归档；
-    - **16+ 外部 CLI 智能体原生接入**：支持 **Claude Code、OpenCode、Codex、Gemini CLI、WorkBuddy / CodeBuddy、Google Antigravity、Hermes、OpenClaw、Kimi Code、MiniMax Code、GitHub Copilot CLI、Oh My Pi、ZCode、Qoder** 等——**严格尊重每个 CLI 自身的原生模型与登录态，绝不强行篡改模型！**
-13. **AI 客服**：托管私域/识流客服进程、从历史聊天记录/PDF 自动提炼话术知识库、主动跟进计划与经验工作记忆。
-14. **AI 获客**：自动化线索扫描、意向客户打分、精准话术触达与跟进记录。
-15. **编排**：可视化多步工作流（文案 → 生图 → 视频 → 飞书推送 / Bot 协作）+ 定时心跳巡检规则。
-16. **扩展**：一键连接 **OPC 六大扩展库（`opc.gz009.com`）**——技能库 / 插件库 / CLI 工具库 / MCP 库 / 系统插件库 / 市场；内置 **飞书 / 企业微信 / 钉钉 / Telegram** 扫码优先通信通道接入向导。
-
-### 全局常驻双抽屉
-- **全局多标签侧栏浏览器**：随时在工作台右侧开多标签网页查阅资料、登录自媒体后台，并支持**一键将当前网页转为自定义 RSS 源**；
-- **右侧总助手抽屉**：在任何页面都能随手唤醒总助手，引用当前内容直接改稿或派活。
+- **硬件要求**：普通 Windows 10/11 电脑（4 核 CPU / 8 GB 内存即可流畅运行；不启用本地 1B 模型时 2 核 4 GB 即可）
+- **DSH 插件版**：需先安装 DeepSeek Harness (DSH) 桌面端（Node.js 20+）
+- **Pi 独立便携版**：**免装 DSH、免配 Node 环境**，解压双击 `AI-Staff-Studio.exe` 直接运行
 
 ---
 
-## 三、开发思路与工程架构哲学（为什么它比普通 AI 工具好用 10 倍）
+## 免费体验与授权方案
 
-1. **商业彻底解耦，绝不暗坑用户**：很多 AI 软件靠「免费软件 + 3 倍加价卖 Token」割韭菜；我们把 **软件使用授权（¥99/年）** 与 **API 接入服务（¥99/月）** 物理分开——你有自己的 DeepSeek / OpenAI / 硅基流动 / 火山方舟 Key？直接填进「自定义 API」照样全功能跑通；懒得折腾多平台买号？再单独买 ¥99/月 平台套餐，一个 Key 打通文本、生图、MiniMax H3 视频。
-2. **本地优先 + 零明文泄露**：所有灵感、知识库、聊天记录、账号 Cookie、API Key 全部保存在你本机（文件权限 `0600`），DSH 底层配置只写凭据引用名（`GZ009_API_KEY`），绝不把密钥明文写进配置文件或上传云端。
-3. **混合双模型省钱架构**：心跳巡检、短意图路由、截图初筛等高频轻任务优先走本地轻模型（0 云端 Token 消耗），长文创作与多步推理才调云端主力模型，把每一分 Token 花在刀刃上。
-4. **让每个 CLI 发挥真正实力**：接入 Claude Code、Codex、OpenCode、CodeBuddy 时，不强行用工作台模型去覆盖它们，保留各家 CLI 最强原生模型与登录态，真正做到「兼收并蓄、各司其职」。
-5. **安全商业保护 + 开放扩展生态**：商业发行版采用单文件编译压缩保护确保团队能长期盈利与高频迭代；同时开源 [AGPL-3.0 扩展模板库](https://github.com/lesumhui/ai-staff-studio)（含零依赖 MCP Server、Skill、Workflow 模板），方便开发者为团队定制私有工具。
+- **官网与注册领体验**：https://opc.gz009.com
+- **新用户零门槛验货**：下载任意版本启动后，点击右上角 **「商业激活」→ 邮箱注册**，立即免费赠送 **24 小时全功能体验**（同时自动同步授权 RSSHub），测满意再买！
 
----
-
-## 四、价格透明（使用授权与 API 接入彻底分开）
-
-| 方案 | 现价（原价） | 包含内容 | 适合谁 |
+| 项目 | 现价（原价） | 包含内容 | 说明 |
 |---|---|---|---|
-| **使用授权（软件 + 更新）** | **¥99 / 年** ~~¥299 / 年~~ | 软件全功能解锁 + 1 年持续更新 + 附带 RSSHub 同步 + 飞书双向同步；一机一码 / 邮箱登录；**新用户注册即送 24h 全功能体验** | 所有创作者、自媒体团队、一人公司（可自带任意 API） |
-| **API 接入服务（可选单独购买）** | **¥99 / 月（包）** ~~¥199 / 月~~ | 视频生成 **MiniMax H3（100 秒 · 720P）** + **99 元套餐包含 5 小时流量、周流量、月流量** + 平台全套文本/Agent/生图/视频模型；买后获得 `api.gz009.com` 账号、URL 与 Key；**DSH 版与 Pi 独立版共用同一额度** | 想省心一站式配齐全部对话 + 商汤生图 + 视频模型的用户 |
+| **使用授权** | **¥99 / 年** ~~¥299 / 年~~ | 软件全功能解锁 + 一年持续更新 + 附带 RSSHub 同步 + 飞书双向同步 | 一机一码 / 邮箱登录；**不含 API 额度**，可自由接入你自己的任意 OpenAI 兼容 API |
+| **API 接入服务** | **¥99 / 月（包）** ~~¥199 / 月~~ | 视频生成 **MiniMax H3（100 秒 · 720P）** + **5 小时流量 / 周流量 / 月流量** + 平台全套文本/生图/视频模型 | **可选单独购买**；买后提供 `api.gz009.com` 账号、URL 与 Key；**DSH 版与 Pi 独立版共用同一额度合并计费** |
 
 ---
 
-## 五、3 步上手（先领 24 小时免费体验，好用再买！）
+## 更新计划
 
-### 第 1 步：下载安装包
-- **DSH 插件版（v3.2.0，27.7 MB）**：
-  - GitHub 全球源：[下载 v3.2.0 商业安装包](https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v3.2.0)（`ai-staff-studio-dsh-3.2.0-install.tgz`）
-  - Gitee 国内高速源：[下载 v3.2.0 商业安装包](https://gitee.com/lesumhui/ai-staff-studio-releases/releases/tag/v3.2.0)
-  - 安装方法：DSH 桌面端 →「插件 → 从本地包安装」选择 `.tgz`，重启即可。
-- **Pi 底座独立便携版（免装 DSH，解压即用）**：
-  - 轻量引导体验包（25.4 MB）：[GitHub 下载](https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v4.3.8-standalone) ｜ [Gitee 国内下载](https://gitee.com/lesumhui/ai-staff-studio-releases/releases/tag/v4.3.8-standalone)
-  - 最新 **v4.3.8 完整便携体（891.6 MB，含本地 1B 引擎 + ego）**：[官方国内高速直链](https://dsh.gz009.com/releases/AI-Staff-Studio-v4.3.8-Electron-win-x64.zip)
-
-### 第 2 步：免费注册领 24 小时全功能体验
-- 打开软件 → 点击右上角 **「商业激活」** → 输入邮箱获取验证码完成注册，**立即开通 24 小时全功能免费体验**（自动同步授权 RSSHub）。
-
-### 第 3 步：接入模型 & 升级正式授权
-- 进入 **「统一设置 → 大模型 → API 接入」** 填你自己的 OpenAI 兼容 API Key，或购买平台 ¥99/月 API 接入服务；
-- 体验满意后，联系下方微信购买 **¥99 / 年 正式激活码**（或企业多设备/定制开发）。
+1. 接入第三方聚合个人收款（乐刷 / 富友 / 汇来米 微信+支付宝自动开卡）
+2. 更多垂类行业 AI 员工预设包与 OPC 六大扩展库生态持续上新
+3. 多设备同步与团队协作房间增强
+4. 移动端飞书 / 企微卡片交互审批与一键发布闭环
 
 ---
 
-## 六、购买授权 / 商务合作 / 赞赏支持作者
+## 安装与运行
+
+### 方式一：DSH 插件版（v3.2.0 · 27.7 MB · 推荐 DSH 用户）
+
+1. 下载商业保护版安装包（零源码泄露，安全校验见 `SHA256SUMS.txt`）：
+   - **Gitee 国内高速**：https://gitee.com/lesumhui/ai-staff-studio-releases/releases/tag/v3.2.0
+   - **GitHub 全球源**：https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v3.2.0
+2. 打开 DSH 桌面端 → **「插件 → 从本地包安装」**，选择 `ai-staff-studio-dsh-3.2.0-install.tgz`；
+3. 重启 DSH 桌面端生效（老用户升级直接下载 `ai-staff-studio-dsh-3.2.0-upgrade.tgz` 解压覆盖即可）。
+
+### 方式二：Pi 底座独立便携版（v4.3.8 · 免装 DSH · 双击即用）
+
+1. 按需下载：
+   - **轻量引导体验包（25.4 MB · 双端直下）**：[Gitee 国内高速](https://gitee.com/lesumhui/ai-staff-studio-releases/releases/tag/v4.3.8-standalone) ｜ [GitHub 全球源](https://github.com/lesumhui/ai-staff-studio-releases/releases/tag/v4.3.8-standalone)
+   - **最新 v4.3.8 完整便携体（891.6 MB · 内置本地 1B 底座 + ego 浏览器）**：[官方国内高速直链](https://dsh.gz009.com/releases/AI-Staff-Studio-v4.3.8-Electron-win-x64.zip)
+2. 解压到不含特殊符号的目录，双击运行即可（与 DSH 版同机共存不冲突）。
+
+### 3 步快速使用
+1. 点击顶栏 **「商业激活」** → 邮箱注册领取 **24h 免费体验**（或填入 `¥99/年` 激活码）；
+2. 点击 **「统一设置 → 大模型 → API 接入」** → 填入平台 `api.gz009.com` Key 或你自己的自定义 OpenAI 兼容 Key 并测试连通（DSH 版会自动同步覆盖 DSH 底层模型提供商，无需再去总设置重复配）；
+3. 切到 **「灵感工作台」** 记一句灵感一键成图文，或在 **「AI 员工」** 拉个多 Agent 会议房间开始派活！
+
+---
+
+## 购买授权 / 交流讨论 / 赞赏支持
 
 - **官网与扩展库**：https://opc.gz009.com
-- **平台 API 控制台**：https://api.gz009.com
-- **开源扩展模板库（MCP / Skill / Workflow）**：[GitHub](https://github.com/lesumhui/ai-staff-studio) ｜ [Gitee](https://gitee.com/lesumhui/ai-staff-studio)
-- **购买授权 / 续费 / 直播同款咨询 / 微信赞赏（电话 & 微信同号）**：**`13434766665`**
+- **API 控制台**：https://api.gz009.com
+- **开源扩展模板库（AGPL-3.0）**：[GitHub](https://github.com/lesumhui/ai-staff-studio) ｜ [Gitee](https://gitee.com/lesumhui/ai-staff-studio)
+- **购买 ¥99/年 授权 · 直播同款咨询 · 进群交流 · 微信/支付宝赞赏（电话 & 微信同号）**：**`13434766665`**
 
-> ☕ **觉得项目对你的自媒体/一人公司效率有帮助？**  
-> 欢迎点亮右上角 **Star ⭐**，或添加微信 **`13434766665`** 交流实战玩法、购买 ¥99/年 正式授权，也欢迎微信 / 支付宝随心赞赏支持作者持续高频更新！（需要企业私有化部署或专属 AI 员工定制也可直接微信沟通）
+> ☕ **觉得好用？点个 Star ⭐ 支持持续更新！**  
+> 欢迎加微信 **`13434766665`** 进交流群看实战玩法、拿直播间福利激活码，也欢迎微信 / 支付宝随心赞赏支持作者！
 
 ---
 
