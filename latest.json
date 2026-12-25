@@ -1,7 +1,7 @@
 {
   "version": "3.2.0",
   "pluginVersion": "3.2.0",
-  "releasedAt": "2026-12-25T08:13:21.120Z",
+  "releasedAt": "2026-12-25T09:34:00.731Z",
   "forceUpdate": false,
   "licenseServer": "https://dsh.gz009.com",
   "pricing": {
@@ -17,40 +17,40 @@
     "商业保护版单文件编译打包，支持 Gitee / GitHub / dsh.gz009.com 三源自动更新"
   ],
   "patch": {
-    "fileName": "dsh-media-desk-3.2.0-commercial-upgrade.tgz",
-    "size": 29037672,
-    "sha256": "0057fbb73fe04c7bafb2a0339d4de1747d572a9ba24be6fcb7acedc2bf7a1acc",
-    "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/dsh-media-desk-3.2.0-commercial-upgrade.tgz",
+    "fileName": "ai-staff-studio-dsh-3.2.0-upgrade.tgz",
+    "size": 29037697,
+    "sha256": "024c841ab97c7bf73a054de9737de70b0f562d2512542a71bacb973d151bebe5",
+    "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-upgrade.tgz",
     "mirrors": [
       {
         "source": "github",
         "label": "GitHub 全球源",
-        "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/dsh-media-desk-3.2.0-commercial-upgrade.tgz"
+        "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-upgrade.tgz"
       },
       {
         "source": "dsh.gz009.com",
         "label": "官方源（dsh.gz009.com）",
-        "url": "https://dsh.gz009.com/releases/dsh-media-desk-3.2.0-commercial-upgrade.tgz"
+        "url": "https://dsh.gz009.com/releases/ai-staff-studio-dsh-3.2.0-upgrade.tgz"
       }
     ]
   },
   "full": {
     "dsh_plugin_commercial": {
       "label": "DSH 商业授权插件包 v3.2.0",
-      "fileName": "dsh-media-desk-3.2.0-commercial-install.tgz",
-      "size": 29047569,
-      "sha256": "4a34ed83d722063d79b8cb9b8a0bcbb4be812f684def130427978c6418d365dc",
-      "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/dsh-media-desk-3.2.0-commercial-install.tgz",
+      "fileName": "ai-staff-studio-dsh-3.2.0-install.tgz",
+      "size": 29038443,
+      "sha256": "17edd561dfc44c86ed8ca9116db2e730f75e23b69b029295d24b2339069224d6",
+      "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-install.tgz",
       "mirrors": [
         {
           "source": "github",
           "label": "GitHub 全球源",
-          "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/dsh-media-desk-3.2.0-commercial-install.tgz"
+          "url": "https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v3.2.0/ai-staff-studio-dsh-3.2.0-install.tgz"
         },
         {
           "source": "dsh.gz009.com",
           "label": "官方源（dsh.gz009.com）",
-          "url": "https://dsh.gz009.com/releases/dsh-media-desk-3.2.0-commercial-install.tgz"
+          "url": "https://dsh.gz009.com/releases/ai-staff-studio-dsh-3.2.0-install.tgz"
         }
       ]
     }

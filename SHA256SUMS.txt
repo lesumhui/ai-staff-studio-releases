@@ -1,2 +1,2 @@
-4a34ed83d722063d79b8cb9b8a0bcbb4be812f684def130427978c6418d365dc  dsh-media-desk-3.2.0-commercial-install.tgz
-0057fbb73fe04c7bafb2a0339d4de1747d572a9ba24be6fcb7acedc2bf7a1acc  dsh-media-desk-3.2.0-commercial-upgrade.tgz
+17edd561dfc44c86ed8ca9116db2e730f75e23b69b029295d24b2339069224d6  ai-staff-studio-dsh-3.2.0-install.tgz
+024c841ab97c7bf73a054de9737de70b0f562d2512542a71bacb973d151bebe5  ai-staff-studio-dsh-3.2.0-upgrade.tgz

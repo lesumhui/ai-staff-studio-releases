@@ -32,8 +32,8 @@
 
 请前往本仓库右侧 **Releases** 下载最新版本：
 
-1. **DSH 插件版（全新安装）**：下载 `dsh-media-desk-<version>-commercial-install.tgz`，在 DSH 桌面端「插件 → 从本地包安装」选择该文件即可。
-2. **DSH 插件版（覆盖升级）**：下载 `dsh-media-desk-<version>-commercial-upgrade.tgz` 解压覆盖原插件目录，重启 DSH 生效。
+1. **DSH 插件版（全新安装）**：下载 `ai-staff-studio-dsh-<version>-install.tgz`，在 DSH 桌面端「插件 → 从本地包安装」选择该文件即可。
+2. **DSH 插件版（覆盖升级）**：下载 `ai-staff-studio-dsh-<version>-upgrade.tgz` 解压覆盖原插件目录，重启 DSH 生效。
 3. **SHA256 校验**：下载后可对照 `SHA256SUMS.txt` 核验文件完整性（Windows PowerShell：`Get-FileHash <文件> -Algorithm SHA256`）。
 4. **激活使用**：安装重启后点击顶栏「商业激活」，输入激活码或使用邮箱注册（赠送 24 小时全功能体验）；API 接入请在「统一设置 → 大模型 → API 接入」中填写平台或自定义 API Key。
 
