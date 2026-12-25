@@ -24,6 +24,15 @@
 
 ---
 
+## 🎬 产品演示视频（v4.3.8 产品使用说明 · 剧情合成版）
+
+> 几分钟看懂 **AI 员工 STUDIO** 怎么把灵感采集、爆款写作、多 AI 员工并发协作、飞书双向同步和自动成片串成一条龙：
+>
+> - 🚀 **国内高速观看 / 下载（Gitee 源 · 24.3 MB）**：[AI-Staff-Studio-v4.3.8-Demo-Story.mp4](https://gitee.com/lesumhui/ai-staff-studio-releases/releases/download/v4.3.8-standalone/AI-Staff-Studio-v4.3.8-Demo-Story.mp4)
+> - 🌍 **全球高速观看 / 下载（GitHub 源 · 24.3 MB）**：[AI-Staff-Studio-v4.3.8-Demo-Story.mp4](https://github.com/lesumhui/ai-staff-studio-releases/releases/download/v4.3.8-standalone/AI-Staff-Studio-v4.3.8-Demo-Story.mp4)
+
+---
+
 ## 底层架构与开发思路
 
 开源扩展模板与协议入门：https://github.com/lesumhui/ai-staff-studio （Gitee 镜像：https://gitee.com/lesumhui/ai-staff-studio ）
