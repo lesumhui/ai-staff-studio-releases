@@ -1,0 +1,29 @@
+AI Staff Studio Commercial License
+
+Copyright (c) 2026 AI Staff Studio (opc.gz009.com / dsh.gz009.com). All rights reserved.
+
+1. Grant of License
+   This repository distributes compiled binary packages and documentation for
+   AI Staff Studio ("the Software"). Subject to holding a valid commercial
+   license (¥99/year) or an active trial account issued by https://dsh.gz009.com,
+   you are granted a limited, non-exclusive, non-transferable license to install
+   and use the Software on your authorized device(s).
+
+2. Restrictions
+   Without prior written permission from the copyright holder, you may NOT:
+   - Reverse engineer, decompile, disassemble, or attempt to extract source code;
+   - Bypass, disable, or tamper with license verification, machine binding, or
+     usage quota controls;
+   - Redistribute, resell, sublicense, or host the Software as a competing service.
+
+3. API Service Separation
+   Software usage licensing is separate from API access service subscriptions
+   (https://api.gz009.com). Users may either purchase the platform API plan or
+   connect their own OpenAI-compatible API endpoint.
+
+4. Disclaimer
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+Contact: 13434766665 | https://opc.gz009.com

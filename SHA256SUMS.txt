@@ -1,0 +1,2 @@
+4a34ed83d722063d79b8cb9b8a0bcbb4be812f684def130427978c6418d365dc  dsh-media-desk-3.2.0-commercial-install.tgz
+0057fbb73fe04c7bafb2a0339d4de1747d572a9ba24be6fcb7acedc2bf7a1acc  dsh-media-desk-3.2.0-commercial-upgrade.tgz
